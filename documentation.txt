@@ -1,0 +1,25 @@
+project title : math painting
+description:
+            make image by pil (pillow) module using numpy arrays by giving values to it and making images by it
+            simple project on numpy module and pil module
+objects:
+        canvas:
+            height
+            width
+            color
+            data
+            make(image path)
+        rectangle:
+            x,y
+            height
+            width
+            color
+            draw(canvas)
+        square:
+            x,y
+            side
+            color
+            draw(canvas)
+
+
+
